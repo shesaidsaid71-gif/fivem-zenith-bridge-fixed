@@ -1,0 +1,6 @@
+{
+  "notify_success": "Success",
+  "notify_error": "Error",
+  "notify_info": "Info",
+  "notify_warning": "Warning"
+}
